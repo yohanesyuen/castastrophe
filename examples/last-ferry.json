@@ -1,0 +1,270 @@
+{
+  "id": "last-ferry",
+  "title": "The Last Ferry and the Unpaid Otter",
+  "constraints": "Synthetic Singapore-inspired harbour. No magical powers. One ticket, three goals, rising water. Agents may fail or compromise. Never assign compulsory Singlish.",
+  "rooms": [
+    {
+      "id": "jetty",
+      "name": "Rain-soaked jetty",
+      "description": "The last ferry sounds its horn. Water creeps over the boards."
+    },
+    {
+      "id": "shed",
+      "name": "Ticket shed",
+      "description": "A rusted shutter rattles beside a radio."
+    }
+  ],
+  "exits": [
+    {
+      "id": "shed-door",
+      "from": "jetty",
+      "to": "shed",
+      "name": "shed"
+    },
+    {
+      "id": "jetty-door",
+      "from": "shed",
+      "to": "jetty",
+      "name": "jetty"
+    }
+  ],
+  "objects": [
+    {
+      "id": "ticket",
+      "name": "last ferry ticket",
+      "location": "shed",
+      "description": "One seat. No refunds."
+    },
+    {
+      "id": "radio",
+      "name": "harbour radio",
+      "location": "shed",
+      "description": "A working radio links the harbour office.",
+      "use_effect": {
+        "resource": "dry_boards",
+        "amount": 1,
+        "description": "The harbour radio reaches a workboat. Its skipper promises a lift only if the crew abandon their cargo."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "mei",
+      "name": "Mei Tan",
+      "location": "jetty"
+    },
+    {
+      "id": "rafi",
+      "name": "Rafi Osman",
+      "location": "shed"
+    },
+    {
+      "id": "vale",
+      "name": "Evelyn Vale",
+      "location": "jetty"
+    }
+  ],
+  "sheets": [
+    {
+      "id": "mei",
+      "name": "Mei Tan",
+      "history": "Former paramedic now repairing bicycles. Once obeyed a delay that cost a patient her hand.",
+      "formative_experiences": [
+        "Former paramedic now repairing bicycles. Once obeyed a delay that cost a patient her hand."
+      ],
+      "occupation": "bicycle mechanic",
+      "expertise": [
+        "mechanical repair",
+        "first aid"
+      ],
+      "intellectual_limitations": [
+        "abstract finance"
+      ],
+      "values": [
+        "care",
+        "practical honesty"
+      ],
+      "fears": [
+        "being too late"
+      ],
+      "aspirations": [
+        "leave with self-respect"
+      ],
+      "short_term_objectives": [
+        "get the stranded child to safety"
+      ],
+      "long_term_ambitions": [
+        "build a more secure life"
+      ],
+      "relationships": {
+        "others": "owes rafi a repair"
+      },
+      "speech_register": "plain direct English, warm when nervous",
+      "cadence": "short sentences; questions become instructions under stress",
+      "conversational_habits": [
+        "touches a tool before committing"
+      ],
+      "emotional_tendencies": [
+        "anger at avoidable delay"
+      ],
+      "contradictions": [
+        "hates authority but wants someone else to decide"
+      ],
+      "secrets": [
+        "the radio battery is nearly dead"
+      ],
+      "private_knowledge": [
+        "the radio battery is nearly dead"
+      ],
+      "misconceptions": [
+        "the others have more choices than I do"
+      ]
+    },
+    {
+      "id": "rafi",
+      "name": "Rafi Osman",
+      "history": "A former harbour electrician who supports his father. Lost his licence after accepting blame for a supervisor.",
+      "formative_experiences": [
+        "A former harbour electrician who supports his father. Lost his licence after accepting blame for a supervisor."
+      ],
+      "occupation": "ticket seller",
+      "expertise": [
+        "harbour wiring",
+        "local routes"
+      ],
+      "intellectual_limitations": [
+        "medical care"
+      ],
+      "values": [
+        "family",
+        "fair payment"
+      ],
+      "fears": [
+        "losing his income"
+      ],
+      "aspirations": [
+        "leave with self-respect"
+      ],
+      "short_term_objectives": [
+        "keep the last ticket until his wages are paid"
+      ],
+      "long_term_ambitions": [
+        "build a more secure life"
+      ],
+      "relationships": {
+        "others": "mei once fixed his bicycle free"
+      },
+      "speech_register": "patient, dry humour; concrete comparisons",
+      "cadence": "slow explanations interrupted by a sudden blunt refusal",
+      "conversational_habits": [
+        "jokes when cornered"
+      ],
+      "emotional_tendencies": [
+        "resentment hidden by hospitality"
+      ],
+      "contradictions": [
+        "generous with food but guards money"
+      ],
+      "secrets": [
+        "hid emergency fare under the counter"
+      ],
+      "private_knowledge": [
+        "hid emergency fare under the counter"
+      ],
+      "misconceptions": [
+        "the others have more choices than I do"
+      ]
+    },
+    {
+      "id": "vale",
+      "name": "Evelyn Vale",
+      "history": "A risk assessor sent to close the jetty before an insurance inspection. Her last honest report was buried.",
+      "formative_experiences": [
+        "A risk assessor sent to close the jetty before an insurance inspection. Her last honest report was buried."
+      ],
+      "occupation": "insurance assessor",
+      "expertise": [
+        "risk assessment",
+        "negotiation"
+      ],
+      "intellectual_limitations": [
+        "hands-on repairs"
+      ],
+      "values": [
+        "professional independence",
+        "safety"
+      ],
+      "fears": [
+        "being made a scapegoat"
+      ],
+      "aspirations": [
+        "leave with self-respect"
+      ],
+      "short_term_objectives": [
+        "close the jetty before the inspection without admitting the warning was late"
+      ],
+      "long_term_ambitions": [
+        "build a more secure life"
+      ],
+      "relationships": {
+        "others": "rafi sees her as the company"
+      },
+      "speech_register": "precise professional English, private flashes of exasperation",
+      "cadence": "complete measured sentences; brevity when frightened",
+      "conversational_habits": [
+        "answers questions with a price or condition"
+      ],
+      "emotional_tendencies": [
+        "shame turning into stubbornness"
+      ],
+      "contradictions": [
+        "wants transparency while concealing her own error"
+      ],
+      "secrets": [
+        "received the flood warning yesterday"
+      ],
+      "private_knowledge": [
+        "received the flood warning yesterday"
+      ],
+      "misconceptions": [
+        "the others have more choices than I do"
+      ]
+    }
+  ],
+  "resources": {
+    "dry_boards": 3
+  },
+  "pressures": [
+    {
+      "id": "water-rise",
+      "at": 120,
+      "description": "Water swallows the lowest boards. The jetty grows harder to cross.",
+      "resource": "dry_boards",
+      "amount": -1
+    },
+    {
+      "id": "ferry-leaves",
+      "at": 300,
+      "description": "The ferry departs. Anyone still on the jetty must find another way.",
+      "resource": "dry_boards",
+      "amount": -2
+    }
+  ],
+  "interventions": [
+    {
+      "id": "warning-bell",
+      "kind": "environmental",
+      "type": "environmental",
+      "eligible": true,
+      "description": "The ferry master rings the final boarding bell. The departing ferry will not wait for agreement."
+    }
+  ],
+  "public_objectives": [
+    {
+      "id": "escape",
+      "description": "Find safe passage before the ferry leaves",
+      "public": true,
+      "status": "active"
+    }
+  ]
+}
