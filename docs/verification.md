@@ -39,3 +39,7 @@ A generated game was migrated and started using the package's actual setup CLI. 
 The local original chapter had 4,169 words, 162 paragraphs, two simulation terms, ten ISO timestamps and 116 procedural-vocabulary matches. It differs from the public post, which contains an adjacent repeated suffix. [Narrative methodology](narrative.md) shows synthetic before/after examples and explains the diagnostic limits.
 
 No revised chapter has received human editorial approval. Speaker attribution has a blinded evaluation interface and deterministic boundary tests; no held-out human attribution score or statistically supported voice improvement is claimed. The engine does not prove semantic continuity or artistic merit. Real generated prose still needs source comparison and human revision. Provider-scale load and public multiplayer hosting were not tested. No project licence was supplied or invented; dependency licences remain their own.
+
+## Hosted CI status
+
+The public `main` branch and pushed commit were verified, including anonymous Git access. The initial GitHub Actions job did not start because of an account-level runner restriction; it executed no test steps. Hosted CI is therefore blocked externally, and the test results above are local results from both the development checkout and the sanitised publication checkout.
